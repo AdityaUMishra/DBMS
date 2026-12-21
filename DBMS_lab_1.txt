@@ -1,0 +1,87 @@
+DBMS LAB 
+first lab : 21/12/2026
+
+Open SQL Plus :
+-> user name : system
+   password : system
+
+Understandings :
+
+1. Schema : Collection of database objects owned by a user
+2. Instance : 
+
+Commands :
+
+1. select * from tab;
+-> is an Oracle SQL query that lists all tables, views, clusters, and synonyms owned by your current database user.
+
+2. select user from DUAL;
+-> is an Oracle SQL query that returns the username of your current database session.
+
+3. DESC <table name>;
+->  a SQL/CLI command that shows a table's structure.
+
+4.
+CREATE TABLE STUDENT
+(
+STUDENT_ID NUMBER(5),
+STUDENT_NAME VARCHAR2(30),
+BRANCH VARCHAR2(20),
+SEMESTER NUMBER(2),
+CITY VARCHAR2(20)
+);
+
+-> • STUDENT: The name of the table being created.
+   • STUDENT_ID NUMBER(5): Stores up to a 5-digit integer (from -99999 to 99999).
+   • STUDENT_NAME VARCHAR2(30): Stores variable-length text up to 30 characters.
+   • BRANCH VARCHAR2(20): Stores variable-length text up to 20 characters (e.g., 'CSE', 'Mechanical').
+   • SEMESTER NUMBER(2): Stores up to a 2-digit integer (from -99 to 99).
+   • CITY VARCHAR2(20): Stores variable-length text up to 20 characters.
+
+5. INSERT INTO STUDENT
+   VALUES(102,'Priya','CSE',3,'Pune');
+-> This SQL statement inserts a single row into 
+   the STUDENT table with the values 102, 'Priya', 'CSE', 3, and 'Pune' .
+
+6. SELECT <attribute>
+   FROM <table> ;
+-> • SELECT <attribute>. Specifies the exact column (or field) you want to view. To select multiple columns, separate them with commas. To select every column in the table, replace <attribute> with an asterisk (*).
+   • FROM <table>. Tells the database which table contains the data you are requesting.
+   • ;. Marks the end of the SQL statement.
+
+7. SELECT *
+   FROM STUDENT
+   WHERE CITY = 'Pune';
+->
+
+8. SELECT *
+   FROM STUDENT
+   ORDER BY STUDENT_NAME ASC;
+->
+
+SOFTWARE AND HARDWARE REQUIREMENT
+-> OS : WINDOW 10/11
+   DATABASE : ORACLE DB 11G
+   INTERFACE : ORACLE SQL DEVELOPER
+   ALTERNATIVE : SQL * Plus
+   RAM : MIN. 4GB
+   PROCESSOR : INTEL/AMD
+   STORAGE : 10GB
+
+CATEGORY OF QUERY :
+DDL(Data Defination Language) : defines db structure.
+DML(Data Manipulation Language) : manipulates records of db.
+DQL(Data Query Language) : Retrives records.
+DCL(Data Control Language) : Control Permissions.
+TCL(Transaction Control Language) : Manages Transactions.
+
+9. USER CREATION
+   CREATE USER user name;
+   IDENTIFIED BY password;
+
+10. GRANT CREATE TABLE TO Aditya;
+->
+
+11. ALTER USER Aditya
+    QUOTA 50M ON USERS;
+->
