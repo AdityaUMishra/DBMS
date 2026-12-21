@@ -52,12 +52,15 @@ CITY VARCHAR2(20)
 7. SELECT *
    FROM STUDENT
    WHERE CITY = 'Pune';
-->
+-> This SQL query retrieves all columns and records 
+   from the STUDENT table where the CITY column equals 'Pune'.
 
 8. SELECT *
    FROM STUDENT
    ORDER BY STUDENT_NAME ASC;
-->
+-> This SQL query retrieves all columns and records 
+   from the STUDENT table, sorted alphabetically 
+   by STUDENT_NAME from A to Z.
 
 SOFTWARE AND HARDWARE REQUIREMENT
 -> OS : WINDOW 10/11
@@ -80,8 +83,10 @@ TCL(Transaction Control Language) : Manages Transactions.
    IDENTIFIED BY password;
 
 10. GRANT CREATE TABLE TO Aditya;
-->
+-> This SQL statement gives the user named Aditya 
+   the system privilege to create new tables in the database.
 
 11. ALTER USER Aditya
-    QUOTA 50M ON USERS;
-->
+   QUOTA 50M ON USERS;
+-> This Oracle SQL statement allocates 50 megabytes 
+   of storage space in the USERS tablespace to the user Aditya.
